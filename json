@@ -1,0 +1,39 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "tuusuario.precision-click-indicator",
+    "name": "Precision Click Indicator",
+    "version": "v1.0.0",
+    "developer": "TuNombre",
+    "description": "Indicador visual de clics basado en coordenadas fisicas exactas (240Hz/sub-tick) sin desincronizacion.",
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Activar Indicador",
+            "default": true
+        },
+        "record-mode": {
+            "type": "bool",
+            "name": "Modo Grabacion (Práctica)",
+            "description": "Graba tus clics exactos al jugar para usarlos como guia.",
+            "default": true
+        },
+        "show-hold-bars": {
+            "type": "bool",
+            "name": "Mostrar barras de mantener (Hold)",
+            "default": true
+        },
+        "tolerance-units": {
+            "type": "float",
+            "name": "Tolerancia perfecta (unidades X)",
+            "default": 4.5,
+            "min": 1.0,
+            "max": 20.0
+        }
+    }
+}
